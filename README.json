@@ -1130,7 +1130,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:50:43.819Z",
+    "last_updated": "2026-12-01T04:47:18.330Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Scriptable scripts and widgets.",
@@ -1142,7 +1142,7 @@
       "open_issues": 2,
       "owner": "dersvenhesse",
       "repo": "awesome-scriptable",
-      "stars": 1669,
+      "stars": 1671,
       "topics": [
         "awesome",
         "awesome-list",
