@@ -51,7 +51,7 @@
 
   <img src="https://raw.githubusercontent.com/DrieStone/TeslaData-Widget/main/documentation/screen_001.png" width="400"/>  
 
-* [Polestar SoC Medium Widget](https://github.com/niklasvieth/polestar-ios-medium-widget) ⭐ 42 | 🐛 1 | 🌐 JavaScript | 📅 2026-04-19 - Current state of charge of your Polestar 2 as medium widget or as simplified [lockscreen widget](https://github.com/niklasvieth/polestar-ios-lockscreen-widget) ⚠️ Archived.
+* [Polestar SoC Medium Widget](https://github.com/niklasvieth/polestar-ios-medium-widget) ⭐ 42 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-19 - Current state of charge of your Polestar 2 as medium widget or as simplified [lockscreen widget](https://github.com/niklasvieth/polestar-ios-lockscreen-widget) ⚠️ Archived.
 
   <img src="https://raw.githubusercontent.com/niklasvieth/polestar-ios-medium-widget/main/images/polestar_medium_widget_relative.jpeg" width="400"/>
 
@@ -73,23 +73,23 @@
 
 ## Calendar
 
-* [ScriptableWordClockWidget](https://github.com/bitKrakenCode/ScriptableWordClockWidget) ⭐ 87 | 🐛 2 | 🌐 JavaScript | 📅 2025-05-09 - Clock showing the current time in writing.
+* [ScriptableWordClockWidget](https://github.com/bitKrakenCode/ScriptableWordClockWidget) ⭐ 88 | 🐛 2 | 🌐 JavaScript | 📅 2025-05-09 - Clock showing the current time in writing.
 
   <img src="https://user-images.githubusercontent.com/59827320/133928177-b32f866d-0ae5-46c8-89c9-aa2cb21971e4.png" width="400"/>
 
-* [Class Schedule Viewer](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/Schedule%20Widget) ⭐ 79 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-23 - Displays your daily or weekly class schedule from a Google Sheet.
+* [Class Schedule Viewer](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/Schedule%20Widget) ⭐ 84 | 🐛 0 | 🌐 JavaScript | 📅 2027-01-01 - Displays your daily or weekly class schedule from a Google Sheet.
 
   <img src="https://raw.githubusercontent.com/rushhiii/Scriptable-IOSWidgets/refs/heads/main/.assets/schedule/schedule_showcase.png" width="700"/>
 
-* [Countdown Widget](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/Countdown%20Widget) ⭐ 79 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-23 - A fully customizable countdown widget, powered by Google Sheets. Track upcoming events (birthdays, anniversaries, deadlines) on your iOS home screen with dynamic countdowns, age display, color/icon customization, flexible layouts, offline support, and Google Sheets integration.
+* [Countdown Widget](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/Countdown%20Widget) ⭐ 84 | 🐛 0 | 🌐 JavaScript | 📅 2027-01-01 - A fully customizable countdown widget, powered by Google Sheets. Track upcoming events (birthdays, anniversaries, deadlines) on your iOS home screen with dynamic countdowns, age display, color/icon customization, flexible layouts, offline support, and Google Sheets integration.
 
   <img src="https://raw.githubusercontent.com/rushhiii/Scriptable-IOSWidgets/refs/heads/main/.assets/countdown/countdow_showcase.png" width="700"/>
 
-* [Life Progress](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/Birthday%20Widget) ⭐ 79 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-23 - Displays exact age, days lived, and birthday progress using a circular ring.
+* [Life Progress](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/Birthday%20Widget) ⭐ 84 | 🐛 0 | 🌐 JavaScript | 📅 2027-01-01 - Displays exact age, days lived, and birthday progress using a circular ring.
 
   <img src="https://raw.githubusercontent.com/rushhiii/Scriptable-IOSWidgets/refs/heads/main/.assets/birthday/birthday_showcase.png" width="400"/>
 
-* [daysUntilBirthday](https://github.com/lwitzani/daysUntilBirthday) ⭐ 52 | 🐛 3 | 🌐 JavaScript | 📅 2022-03-08 - List of upcoming birthdays from contacts.
+* [daysUntilBirthday](https://github.com/lwitzani/daysUntilBirthday) ⭐ 51 | 🐛 2 | 🌐 JavaScript | 📅 2022-03-08 - List of upcoming birthdays from contacts.
 
   <img src="https://raw.githubusercontent.com/lwitzani/daysUntilBirthday/main/fullySetupWidget.PNG" width="400"/>
 
@@ -163,15 +163,15 @@
 
 ## Reading
 
-* [scriptable-news-Widget.js](https://github.com/Saudumm/scriptable-News-Widget) ⭐ 130 | 🐛 9 | 🌐 JavaScript | 📅 2021-11-24 - The latest posts from a feed or a WordPress blog.
+* [scriptable-news-Widget.js](https://github.com/Saudumm/scriptable-News-Widget) ⭐ 131 | 🐛 9 | 🌐 JavaScript | 📅 2021-11-24 - The latest posts from a feed or a WordPress blog.
 
   <img src="https://raw.githubusercontent.com/Saudumm/scriptable-News-Widget/main/images/widgets.jpg" width="800"/>
 
-* [MyQuotes](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/Quote%20Widget) ⭐ 79 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-23 - Display daily inspirational quotes pulled from your own Google Sheet. Supports categories like Zen, Gita, Aurelius, Kafka, and more, with auto-refresh and customizable colors.
+* [MyQuotes](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/Quote%20Widget) ⭐ 84 | 🐛 0 | 🌐 JavaScript | 📅 2027-01-01 - Display daily inspirational quotes pulled from your own Google Sheet. Supports categories like Zen, Gita, Aurelius, Kafka, and more, with auto-refresh and customizable colors.
 
   <img src="https://raw.githubusercontent.com/rushhiii/Scriptable-IOSWidgets/refs/heads/main/.assets/quotes/quote_showcase.png" width="800"/>
 
-* [sonntagsfrage](https://github.com/henningtillmann/sonntagsfrage) ⭐ 33 | 🐛 3 | 🌐 JavaScript | 📅 2024-05-09 - The latest German political poll results.
+* [sonntagsfrage](https://github.com/henningtillmann/sonntagsfrage) ⭐ 33 | 🐛 4 | 🌐 JavaScript | 📅 2024-05-09 - The latest German political poll results.
 
   <img src="https://raw.githubusercontent.com/henningtillmann/sonntagsfrage/main/screenshot-1.png" width="400"/>
 
@@ -235,13 +235,13 @@
 
   <img src="https://camo.githubusercontent.com/30832e8a15e65027863fc897d902810c1cbd3160f7c0e0a6ae96d3c37720cdca/68747470733a2f2f736978636f6c6f72732e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032312f30382f6e65772d6171692e6a7067" width="400"/>
 
-* [scriptable-testflight-watcher](https://github.com/FifiTheBulldog/scriptable-testflight-watcher) ⭐ 110 | 🐛 3 | 🌐 JavaScript | 📅 2023-10-09 - Get notifications about new spots in TestFlight betas.
+* [scriptable-testflight-watcher](https://github.com/FifiTheBulldog/scriptable-testflight-watcher) ⭐ 111 | 🐛 3 | 🌐 JavaScript | 📅 2023-10-09 - Get notifications about new spots in TestFlight betas.
 
-* [GitHub Visuals](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/GitHubStats%20Widget) ⭐ 79 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-23 - GitHub widget with contributions heatmap, commits, streaks, stars, and repo stats in themed layouts.
+* [GitHub Visuals](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/GitHubStats%20Widget) ⭐ 84 | 🐛 0 | 🌐 JavaScript | 📅 2027-01-01 - GitHub widget with contributions heatmap, commits, streaks, stars, and repo stats in themed layouts.
 
   <img src="https://raw.githubusercontent.com/rushhiii/Scriptable-IOSWidgets/refs/heads/main/.assets/githubstats/githubstats_showcase.png" width="800"/>
 
-* [Time-Progress](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/TimeProgress%20Widget) ⭐ 79 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-23 - Animated progress rings and grids showing your day, week, month, and year at a glance.
+* [Time-Progress](https://github.com/rushhiii/Scriptable-IOSWidgets/tree/main/Widgets/TimeProgress%20Widget) ⭐ 84 | 🐛 0 | 🌐 JavaScript | 📅 2027-01-01 - Animated progress rings and grids showing your day, week, month, and year at a glance.
 
   <img src="https://raw.githubusercontent.com/rushhiii/Scriptable-IOSWidgets/main/.assets/timeprogress/timeprogress_showcase.png" width="800"/>
 
@@ -249,7 +249,7 @@
 
   <img src="https://raw.githubusercontent.com/p0fi/gitlab-stats-for-scribtable/main/cover.png" width="800"/>
 
-* [github-contributions](https://github.com/ferraridavide/scriptable/blob/main/github-contributions.js) ⭐ 29 | 🐛 0 | 🌐 JavaScript | 📅 2025-01-16 - GitHub contributions heatmap on your lockscreen.
+* [github-contributions](https://github.com/ferraridavide/scriptable/blob/main/github-contributions.js) ⭐ 30 | 🐛 0 | 🌐 JavaScript | 📅 2025-01-16 - GitHub contributions heatmap on your lockscreen.
 
   <img src="https://raw.githubusercontent.com/ferraridavide/scriptable/main/img/github.jpg" width="300"/>
 
@@ -275,7 +275,7 @@
 
 ## Traveling
 
-* [location-location-location](https://github.com/doersino/scriptable-widgets/tree/main/location-location-location) ⭐ 59 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-17 - Show Google Maps image from current location.
+* [location-location-location](https://github.com/doersino/scriptable-widgets/tree/main/location-location-location) ⭐ 61 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-17 - Show Google Maps image from current location.
 
 * [Toronto Bike Share](https://github.com/alexboden/toronto-bike-share-status/blob/main/compact-widget.js) ⭐ 8 | 🐛 0 | 🌐 HTML | 📅 2026-01-16 - Show availabilites of the Toronto Bike Share.
 
@@ -287,7 +287,7 @@
 
 ### Download helper
 
-* [Import-Script.js](https://github.com/supermamon/scriptable-scripts/blob/master/Import-Script.js) ⭐ 240 | 🐛 3 | 🌐 JavaScript | 📅 2022-11-13 - Script to download code (i.e., from Pastebin, GitHub) into Scriptable.
+* [Import-Script.js](https://github.com/supermamon/scriptable-scripts/blob/master/Import-Script.js) ⭐ 241 | 🐛 3 | 🌐 JavaScript | 📅 2022-11-13 - Script to download code (i.e., from Pastebin, GitHub) into Scriptable.
 
 * [scriptdu.de](https://scriptdu.de) - Downloader and updater for scripts.
 
@@ -303,4 +303,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
